@@ -46,28 +46,33 @@ Je suis élève ingénieur en dernière année à l’**ENSA El Jadida**, en **S
 
 ## Compétences techniques
 
-### Backend
-<img src="https://skillicons.dev/icons?i=java,spring,kafka" alt="Java, Spring, Kafka">
+### DevOps & Cloud
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,terraform,prometheus,grafana,git,github,linux,ubuntu,bash,nginx,aws&perline=10" alt="Docker, Kubernetes, Jenkins, GitHub Actions, Terraform, Prometheus, Grafana, Git, GitHub, Linux, Ubuntu, Bash, Nginx, AWS">
 
-Spring Boot · Microservices · Keycloak · JWT
+Docker · Docker Compose · Kubernetes · Jenkins · SonarQube · Terraform · Prometheus / Grafana · Git/GitHub (Pull Requests, protection de branches) · Linux (Ubuntu) · Bash · Nginx · AWS (EC2, ECR)
+
+### Backend
+<img src="https://skillicons.dev/icons?i=java,spring,kafka&perline=10" alt="Java, Spring, Kafka">
+
+Spring Boot · Microservices · API Gateway · Kafka · REST · gRPC · Keycloak · JWT · WebSocket/STOMP
 
 ### Frontend
-<img src="https://skillicons.dev/icons?i=react,angular,ts,tailwind" alt="React, Angular, TypeScript, Tailwind CSS">
+<img src="https://skillicons.dev/icons?i=react,angular,ts,tailwind&perline=10" alt="React, Angular, TypeScript, Tailwind CSS">
 
-### DevOps & Cloud
-<img src="https://skillicons.dev/icons?i=docker,githubactions,git,aws" alt="Docker, GitHub Actions, Git, AWS">
+React · Angular · TypeScript · Tailwind CSS
 
-CI/CD · AWS Academy
+### Bases de données
+<img src="https://skillicons.dev/icons?i=postgres,mysql&perline=10" alt="PostgreSQL, MySQL">
 
-### Systèmes & Réseaux
-<img src="https://skillicons.dev/icons?i=linux,bash,windows" alt="Linux, Bash, Windows">
+PostgreSQL · MySQL · PGVector
 
-Windows Server · TCP/IP · VLAN · OSPF · GNS3
+### Méthodes
+Agile Scrum · UML · Gestion des secrets et variables d’environnement
 
-### Données & IA
-<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL">
+### Notions
+<img src="https://skillicons.dev/icons?i=flutter,php,laravel&perline=10" alt="Flutter, PHP, Laravel">
 
-PGVector · RAG · Ollama · Fine-tuning de LLM
+Réseaux (VLAN, OSPF, GNS3) · Flutter · PHP/Laravel · IA/RAG (Ollama)
 
 ## Certifications AWS Academy
 
